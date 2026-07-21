@@ -1,0 +1,20 @@
+{
+  "_comment": "Official Autarky cell registry. Managed by autarky-project.",
+  "schema_version": 1,
+  "cells": {
+    "nextcloud": {
+      "repo": "autarky-project/cells",
+      "path": "nextcloud",
+      "latest": "0.1.0",
+      "description": "Nextcloud file sync and collaboration",
+      "capabilities": ["state_management", "backup"]
+    },
+    "mail": {
+      "repo": "autarky-project/cells",
+      "path": "mail",
+      "latest": "0.1.0",
+      "description": "Mail server (Stalwart SMTP/IMAP + Bulwark antispam)",
+      "capabilities": ["state_management"]
+    }
+  }
+}

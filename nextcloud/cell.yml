@@ -1,0 +1,18 @@
+name: nextcloud
+version: "0.1.0"
+author: "autarky-project"
+description: "Nextcloud file sync and collaboration"
+default_subdomain: cloud
+capabilities:
+  - state_management
+  - backup
+services:
+  - core
+  - web
+  - db
+  - cache
+requires_layers:
+  - runtime
+  - ingress
+optional_layers:
+  - infra

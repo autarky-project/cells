@@ -1,0 +1,14 @@
+name: mail
+version: "0.1.0"
+author: "autarky-project"
+description: "Mail server — Stalwart SMTP/IMAP + Bulwark antispam"
+capabilities:
+  - state_management
+services:
+  - stalwart
+  - bulwark
+  - hproxy
+requires_layers:
+  - runtime
+  - ingress
+optional_layers: []
